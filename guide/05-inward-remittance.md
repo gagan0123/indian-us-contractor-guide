@@ -63,6 +63,24 @@ People report the first request taking one to two weeks, mostly when it
 went to the branch or lacked the NOC. Once the desk knows you, a day is
 common.
 
+## If the payout went through a payment aggregator
+
+Not every payout arrives as an RTGS from the correspondent. A withdrawal
+in foreign currency to a collection account run by a cross-border payment
+aggregator (a PA-CB, in RBI's term) reaches your bank as a **domestic
+NEFT from the aggregator**, a day or more after the withdrawal. There is no
+NOC for such a credit and your own bank issues nothing for it. The
+certificate comes from **the aggregator's bank**, usually as a download
+in the aggregator's app, one per payout.
+
+Read it when you get it. It should print your name and PAN, the account
+credited, the rupee amount, the foreign-currency amount, the remitter and
+the purpose code. It may print no exchange rate and no fee, and it may
+ask you to regularise the export through your own bank, which is the EDF
+again. Keep the platform's withdrawal confirmation beside it: that is
+where the platform's fee is printed. If the aggregator charged its own
+fee, ask it for the invoice.
+
 ## If the bank will not issue it
 
 Some banks hold the credit itself first: Deel's help centre says

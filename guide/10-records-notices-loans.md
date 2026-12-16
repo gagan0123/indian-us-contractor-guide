@@ -34,7 +34,10 @@ years/2026-27/
   NOTES.md            decisions taken this year and why
 ```
 
-Name files so they sort by date: `2026-09-05 - NOC - <bank> - <UTR>.pdf`.
+Name files so they sort by date, with the date and the reference the
+document prints: `YYYY-MM-DD - <what> - <issuer> - <reference>.pdf`, for
+example `2026-09-05 - NOC for BIRC - <bank> - <UTR>.pdf`. The exact form
+for each remittance paper is in `years/2026-27/03-remittance/README.md`.
 Keep the repo **private** if you put real documents in it, and keep a
 second copy (an encrypted drive or cloud folder) in case of loss.
 
